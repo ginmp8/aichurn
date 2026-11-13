@@ -1,6 +1,6 @@
 <div align="center">
 
-# aichurn
+<img src="assets/banner.webp" alt="aichurn" width="100%">
 
 **Does AI-written code get rewritten faster?**
 
@@ -29,6 +29,11 @@ aichurn denoland/deno        # any public GitHub repo (cloned shallowly to a tem
 No Rust? Download a binary for Linux, macOS or Windows from the [latest release](https://github.com/celaldrg/aichurn/releases/latest).
 Needs git. No network calls except `git clone` for remote repos, no API keys, no telemetry.
 
+<p align="center">
+  <img src="assets/demo.gif" alt="aichurn running in a terminal" width="860">
+  <br><sub>Recorded with <a href="https://github.com/charmbracelet/vhs">vhs</a>.</sub>
+</p>
+
 ## Why
 
 [GitClear's research](https://www.gitclear.com/the_ai_code_quality_maintainability_gap) made "code churn" the
@@ -38,6 +43,11 @@ with a commercial tool.
 
 aichurn computes the same kind of signals **for one repository, from its own history, locally**, and adds the
 split nobody else gives you: **lines from AI-assisted commits vs lines from human commits, in the same codebase.**
+
+<p align="center">
+  <img src="assets/terminal-demo.webp" alt="aichurn, real terminal output" width="860">
+  <br><sub>Real output: <code>aichurn obra/superpowers</code>, run on 2026-11-13.</sub>
+</p>
 
 ## We ran it on popular repos
 
